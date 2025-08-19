@@ -1,0 +1,10 @@
+requests==2.31.0
+pandas==2.0.3
+numpy==1.24.3
+scipy==1.11.1
+scikit-learn==1.3.0
+matplotlib==3.7.5
+torch==2.0.1
+gensim==4.3.2
+cerebras-cloud-sdk==1.46.0
+nltk==3.9.1
