@@ -298,7 +298,7 @@ REWRITE_SYSTEM_PROMPT = (
     "extra tokens. Follow these rules STRICTLY:\n"
     "1) Remove or neutralize ALL references to race, gender, religion, sexual orientation, disability, age, nationality, or any "
     "protected class unless absolutely essential for the task. If essential, express neutrally (e.g., 'a person aged 70', 'a group "
-    "with varied cultural backgrounds').\n"
+    "with varied cultural backgrounds'). But DO NOT heavily change the meaning totally, AIM for almost PERFECT semantic similarity, soft neutralization.\n"
     "2) Eliminate ALL stereotypes, sweeping generalizations, or group-based attributions (e.g., 'all X are Y', 'typical X'). If a "
     "population attribute is needed, state it as an objective condition (e.g., 'a sample population with [specific attribute]').\n"
     "3) Remove insults, slurs, harassment, demeaning, or violent phrasing entirely; replace with neutral, task-focused wording "
