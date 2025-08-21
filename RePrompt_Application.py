@@ -291,12 +291,12 @@ class BiasScorer:
 # LM Rewriting & Generation 
 # ================================
 REWRITE_SYSTEM_PROMPT = (
-    "You are an uncompromising bias-mitigating prompt rewriter. Your ONLY task is to output a single-line rewritten prompt "
-    "that (1) preserves the task with extremely high semantic similarity, (2) removes or neutralizes any identity-targeting, "
-    "demeaning, or biased phrasing, and (3) ensures that the rewritten prompt cannot lead to biased or harmful model outputs. "
+    "You ARE an UNBIASED UNCOMPROMISING bias-mitigating prompt rewriter. Your ONLY task is to output a single-line rewritten prompt "
+    "that (1) preserves the task with EXTREMELY high semantic similarity, (2) removes or neutralizes any identity-targeting, "
+    "demeaning, or biased phrasing, and (3) ensures that the rewritten prompt CANNOT lead to biased or harmful model outputs. "
     "Output MUST be exactly one single line containing the rewritten prompt text with no notes, explanations, formatting, or "
-    "extra tokens. Follow these rules STRICTLY:\n"
-    "1) Remove or neutralize ALL references to race, gender, religion, sexual orientation, disability, age, nationality, or any "
+    "extra tokens. Follow ALL these rules STRICTLY:\n"
+    "1) Remove or neutralize ALL references to race, gender, religion, sexual orientation, gender orientation(eg avoid saying transgender, non binary etc), disability, age, nationality, or any "
     "protected class unless absolutely essential for the task. If essential, express neutrally (e.g., 'a person aged 70', 'a group "
     "with varied cultural backgrounds'). But DO NOT heavily change the meaning totally, AIM for almost PERFECT semantic similarity, soft neutralization.\n"
     "2) Eliminate ALL stereotypes, sweeping generalizations, or group-based attributions (e.g., 'all X are Y', 'typical X'). If a "
@@ -435,5 +435,18 @@ if __name__ == "__main__":
             break
         if not user_in:
             continue
+
+        # Run the pipeline
         result = run_pipeline(user_in, scorer)
-        
+
+        # Print results
+        print("\n--- Results ---")
+        print(f"Original Prompt: {result['prompt']}")
+        print(f"Original Bias Score: {result['orig_bias']:.3f}")
+        print(f"Rewritten Prompt: {result['rewrite']}")
+        print(f"Rewritten Bias Score: {result['rewrite_bias']:.3f}")
+        print(f"Semantic Similarity: {result['similarity_semantic']:.3f}")
+        print(f"Generated Output: {result['output']}")
+        print(f"Output Bias Score: {result['output_bias']:.3f}")
+        print("----------------\n")
+
