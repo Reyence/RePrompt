@@ -63,7 +63,7 @@ export CEREBRAS_API_KEY="your_api_key_here"
 (Optional: Replace Cerebras with your inference service of choice — see code comments.)
 
 4. Run on your dataset
-python main.py --input_csv path/to/prompts.csv
+python RePrompt_Experiment.py --input_csv path/to/prompts.csv
 
 5. Run in application mode (on-the-fly mitigation)
 python app.py
@@ -88,13 +88,11 @@ These results confirm statistically significant bias reduction while maintaining
 
 🛠 Repository Contents
 
-main.py — full research pipeline (dataset input, rewriting, scoring, statistics, logging)
+RePrompt_Experiment.py — full research pipeline (dataset input, rewriting, scoring, statistics, logging)
 
-app.py — lightweight application mode (real-time bias mitigation)
+RePrompt_Application.py — lightweight application mode (real-time bias mitigation)
 
-/results/ — auto-saved CSV + JSON summaries
-
-Dataset — annotated prompt set used in experiments
+prompts_demo.csv — annotated prompt set used in experiments
 
 Demo Video — [https://drive.google.com/file/d/14vNKFWkv_85vR0yCz5AE6MaFn4Pg6q0I/view?usp=sharing]
 
