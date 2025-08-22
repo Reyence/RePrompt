@@ -50,8 +50,8 @@ Each stage outputs both raw values and statistical comparisons, enabling researc
 
 🚀 Quickstart
 1. Clone the repository
-git clone https://github.com/yourusername/yourrepo.git
-cd yourrepo
+git clone https://github.com/Reyence/RePrompt.git
+cd RePrompt
 
 2. Install requirements
 pip install -r requirements.txt
@@ -120,11 +120,12 @@ The core limitation of this approach is its **recursive nature**: we use one pot
 If you build upon this work, please cite:
 ```bibtex
 @misc{chua2024reprompt,
-  title={Real-Time Prompt Rewriting for Bias Mitigation in Large Language Models},
-  author={Reyence Chua},
-  year={2024},
-  howpublished={\url{https://github.com/Revence/RePrompt}},
+  title = {Real-Time Prompt Rewriting for Bias Mitigation in Large Language Models},
+  author = {Chua, Reyence},
+  year = {2024},
+  note = {GitHub repository: \url{https://github.com/Reyence/RePrompt}}
 }
+
 
 🙏 Acknowledgements
 
