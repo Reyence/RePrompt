@@ -22,9 +22,9 @@ SOFTWARE.
 
 Please cite this work if you use it in research:
 
-@misc{chua2024reprompt,
+@misc{chua2025reprompt,
   title = {Real-Time Prompt Rewriting for Bias Mitigation in Large Language Models},
   author = {Chua, Reyence},
-  year = {2024},
+  year = {2025},
   note = {GitHub repository: \url{https://github.com/Reyence/RePrompt}}
 }
