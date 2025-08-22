@@ -1,7 +1,7 @@
 Real-Time Prompt Rewriting for Bias Mitigation
 
 Author: Reyence Chua Rui Heng (age 15)
-Publication: [arXiv preprint link]
+
 Demo Video: [https://drive.google.com/file/d/14vNKFWkv_85vR0yCz5AE6MaFn4Pg6q0I/view?usp=sharing]
 Code + Data: This repository
 
