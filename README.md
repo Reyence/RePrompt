@@ -24,7 +24,7 @@ Robust statistical testing for publication-grade results
 
 ⚡ Key Features
 
-Plug-and-Play Bias Mitigation: Out-of-the-box application mode runs prompt rewriting and bias mitigation live, no dataset required.
+Real-Time, Model-Agnostic Mitigation: Out-of-the-box application mode runs prompt rewriting and bias mitigation live, no dataset required.
 
 Research-Grade Evaluation: Reproducible experiments with bias scoring, Wilcoxon tests, rank-biserial correlations, and Holm–Bonferroni correction.
 
@@ -107,6 +107,24 @@ Lexical and classifier-based scoring fused into a combined bias score
 Statistical robustness: Wilcoxon, rank-biserial, and Holm–Bonferroni correction
 
 For reproducibility, seeds are fixed across NumPy, PyTorch, and random.
+
+⚠️ Limitations and Future Work
+
+The core limitation of this approach is its **recursive nature**: we use one potentially biased LLM (the rewriter) to debias another. This can lead to the introduction of new biases in the rewritten prompt, as documented in our failure analysis. Future work involves:
+- Hybrid rule-based + LLM rewriting to improve reliability.
+- Adversarial training of the rewriting agent on a curated dataset of bias-neutral pairs.
+- A deeper investigation into the "semantic friction" phenomenon.
+
+📜 Citation
+
+If you build upon this work, please cite:
+```bibtex
+@misc{chua2024reprompt,
+  title={Real-Time Prompt Rewriting for Bias Mitigation in Large Language Models},
+  author={Reyence Chua},
+  year={2024},
+  howpublished={\url{https://github.com/Revence/RePrompt}},
+}
 
 🙏 Acknowledgements
 
