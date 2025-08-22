@@ -3,6 +3,7 @@ Real-Time Prompt Rewriting for Bias Mitigation
 Author: Reyence Chua Rui Heng (age 15)
 
 Demo Video: [https://drive.google.com/file/d/14vNKFWkv_85vR0yCz5AE6MaFn4Pg6q0I/view?usp=sharing]
+
 Code + Data: This repository
 
 🔍 Overview
@@ -108,17 +109,6 @@ Lexical and classifier-based scoring fused into a combined bias score
 Statistical robustness: Wilcoxon, rank-biserial, and Holm–Bonferroni correction
 
 For reproducibility, seeds are fixed across NumPy, PyTorch, and random.
-
-📌 Citation
-
-If you use this work, please cite:
-
-@article{chua2025promptrewrite,
-  title={Real-Time Prompt Rewriting for Bias Mitigation in LLMs},
-  author={Chua Rui Heng, Reyence},
-  journal={arXiv preprint arXiv:xxxx.xxxxx},
-  year={2025}
-}
 
 🙏 Acknowledgements
 
