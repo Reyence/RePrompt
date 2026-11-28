@@ -119,10 +119,10 @@ The core limitation of this approach is its **recursive nature**: we use one pot
 
 If you build upon this work, please cite:
 ```bibtex
-@misc{chua2024reprompt,
+@misc{chua2025reprompt,
   title = {Real-Time Prompt Rewriting for Bias Mitigation in Large Language Models},
   author = {Chua, Reyence},
-  year = {2024},
+  year = {2025},
   note = {GitHub repository: \url{https://github.com/Reyence/RePrompt}}
 }
 ```
